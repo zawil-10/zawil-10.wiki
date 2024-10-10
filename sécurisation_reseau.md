@@ -74,3 +74,8 @@ show running-config | include ip nat
 ip nat inside source list 1 interface FastEthernet0/1 overload
 show ip nat translations
 
+## matiere examen 
+
+![image](https://github.com/user-attachments/assets/eabad37a-0f47-4df0-90e8-b84e6cd902dd)
+
+

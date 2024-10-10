@@ -5,6 +5,11 @@ Interface : eth0
 Adresse IP : 10.1.0.1/24  
 Passerelle : 10.1.0.254 (RT-01)
 
+## matiere examen 
+
+![image](https://github.com/user-attachments/assets/eabad37a-0f47-4df0-90e8-b84e6cd902dd)
+
+
 Commandes pour configurer IT-01 (Linux) :
 ```bash
 sudo ifconfig eth0 10.1.0.1 netmask 255.255.255.0
@@ -74,8 +79,5 @@ show running-config | include ip nat
 ip nat inside source list 1 interface FastEthernet0/1 overload
 show ip nat translations
 
-## matiere examen 
-
-![image](https://github.com/user-attachments/assets/eabad37a-0f47-4df0-90e8-b84e6cd902dd)
 
 

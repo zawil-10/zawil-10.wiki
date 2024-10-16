@@ -83,6 +83,6 @@ pour creer une route par default une fois que le dhcp est configurer
 ip route 0.0.0.0 0.0.0.0 dhcp   
 
 Affichez et analysez les tables arp de IT-01, RED-01 et de RT-01.
-´´´arp -n´´´
+```arp -n```
 
 

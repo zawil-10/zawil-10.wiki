@@ -77,9 +77,12 @@ write memory
 show running-config | include ip nat
 show running-config | include ip nat
 ip nat inside source list 1 interface FastEthernet0/1 overload
-show ip nat translations
-pour creer une route par default une fois que le dhcp est configurer 
-ip route 0.0.0.0 0.0.0.0 dhcp
+show ip nat translations   
 
+pour creer une route par default une fois que le dhcp est configurer 
+ip route 0.0.0.0 0.0.0.0 dhcp   
+
+Affichez et analysez les tables arp de IT-01, RED-01 et de RT-01.
+´´´arp -n´´´
 
 

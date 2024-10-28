@@ -108,4 +108,25 @@ arpspoof -i eth0 -t 10.1.0.1 10.1.0.254
 # Empoisonnement ARP pour tromper RT-01 (en faisant croire que RED-01 est IT-01)
 arpspoof -i eth0 -t 10.1.0.254 10.1.0.1
 
+6) Comparez les deux types d’empoisonnement.
+Dans l'empoisonnement ARP unidirectionnel, un seul des deux appareils (IT-01 ou RT-01) est trompé, ce qui signifie que seul le trafic d'un sens est intercepté. Dans l'empoisonnement bidirectionnel (ou double empoisonnement), les deux appareils sont trompés, permettant à RED-01 d'intercepter tout le trafic entre IT-01 et RT-01.   
+
+### 7) Quelles sont les limitations de cette technique ?   
+Les limitations de l'empoisonnement ARP incluent :
+
+Détection : Des systèmes de détection d'intrusion (IDS) et des outils de surveillance réseau peuvent détecter l'empoisonnement ARP.
+Confinement au sous-réseau local : L'empoisonnement ARP fonctionne uniquement dans le même sous-réseau.
+Nécessité d'un accès au réseau local : Un attaquant doit être sur le même réseau local pour effectuer cette attaque.   
+### 8) Quel type d'attaque est réalisé ici ?   
+Il s'agit d'une attaque de type "Man-in-the-Middle" (MITM) via empoisonnement ARP. L'attaquant intercepte et peut potentiellement modifier le trafic entre deux appareils.
+
+### 9) Comment se protéger ?   
+Voici des mesures pour se protéger contre l'empoisonnement ARP :
+
+Utiliser des tables ARP statiques : Configurer des entrées ARP statiques sur des machines critiques, bien que cela puisse être difficile à maintenir dans de grands réseaux.
+Activer la protection ARP dynamique : Certains équipements réseau supportent la "Dynamic ARP Inspection" (DAI) pour vérifier les correspondances IP/MAC.
+Utiliser HTTPS/TLS : Même si l'attaque intercepte le trafic, le chiffrement rend la manipulation ou la lecture des données plus difficile.
+Utiliser des VPN : Un VPN chiffre le trafic et le protège contre les interceptions locales.
+Systèmes de détection d'intrusion : Les IDS peuvent alerter l'administrateur réseau des anomalies liées à des attaques ARP.
+
 
